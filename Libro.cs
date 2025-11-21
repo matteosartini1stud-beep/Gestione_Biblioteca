@@ -27,6 +27,17 @@ namespace Gestione_Biblioteca
         {
             return $"{Titolo} di {Autore}, Numero delle pagine: {NumPagine}, Pubblicato nel {AnnoPubblicazione}";
         }
-     
+        public string ReadingTime()
+        {
+            string ore = "0h";
+            if (NumPagine < 100)
+                ore = "1h";
+            if (NumPagine >= 100 && NumPagine <= 200)
+                ore = "2h";
+            else
+                ore = ">2h";
+            return ore;
+        }
+
     }
 }
