@@ -30,11 +30,23 @@ namespace Gestione_Biblioteca
             Libri.Add(libro);
         }
 
-        public string LibroPerTitolo(string titolo) 
-        { 
-            
-        
+        public List<Libro> CercaTitolo(string titolo)
+        {
+            List<Libro> LibroTrovatoTitolo = new List<Libro>();
+            foreach (Libro l in Libri)
+            {
+                if (l.Titolo.Contains(titolo))
+                {
+                    LibroTrovatoTitolo.Add(l);  // Così aggiungo il libro trovato in base al titolo all'interno della lista che salva tutti i libri con quel titolo
+                }
+                if (LibroTrovatoTitolo.Count() == 0)
+                {
+                    Console.WriteLine("Nessun libro trovato");
+                    return LibroTrovatoTitolo;
+                }
+            }
         }
+
 
         public string LibroPerAutore(string autore)
         {
