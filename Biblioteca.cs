@@ -48,9 +48,17 @@ namespace Gestione_Biblioteca
         }
 
 
-        public string LibroPerAutore(string autore)
+        public List <Libro> LibroPerAutore(string autore)
         {
-
+            foreach (Libro l in Libri)
+            {
+                if (l.Autore.Contains(autore))
+                {
+                    List<Libro> LibroTrovatoAutore = new List<Libro>();
+                    LibroTrovatoAutore.Add(l);  // Così aggiungo il libro trovato in base all'autore all'interno della lista che salva tutti i libri di quell'autore
+                    return LibroTrovatoAutore;
+                }
+            }
         }
 
         public int NumeroLibri()
