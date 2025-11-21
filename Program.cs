@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
 
-        
+        // Commento per verficare modifica remota 
             Console.WriteLine("BENVENUTO NELLA MIA BIBLIOTECA!!");
             Console.WriteLine("Scegli un'opzione tra le seguenti:");
             Libro l1 = new Libro("Harry Potter", "J.K. Rowling", 1990);
